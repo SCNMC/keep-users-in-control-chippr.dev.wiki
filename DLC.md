@@ -22,9 +22,8 @@ In de ontwerpfase hebben wij inspiratie gezocht voor het ontwerp. We hebben op v
 
 Hierop hebben wij de schets aangepast en zijn wij vervolgens begonnen met bouwen.
 
-### Papieren schetsen:
-### Digitale schetsen en aangepaste schets:
-### Inspiratie:
+### Schets ontwerpen:
+https://github.com/SCNMC/keep-users-in-control-chippr.dev/wiki/Schetsen
 
 
 ## ⚒️ Bouwen 
