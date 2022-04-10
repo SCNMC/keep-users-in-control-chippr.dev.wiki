@@ -85,3 +85,5 @@ async function render() {
 Wij hebben gebruik gemaakt van githubpages om dit te integreren.
 
 ## ✅ Testen  
+
+Wij hebben vrijwel geen issues gehad tijdens het testen. De enige issue was dat de css niet werd ingeladen op Githubpages. Dit was een minor issue die we gelijk hadden opgelost. 
