@@ -36,7 +36,45 @@ Wij hebben onderling de taken verdeelt. Boudewijn heeft zich gefocust op het bou
 
 Emona had de taak om de rest van de main section te maken met de footer erbij. Wij hebben een project board aangemaakt om onze vooruitgang te kunnen volgen en om te zien wat er nog gedaan moest worden. Wanneer er een gedeelde van de site af was werd dit verwerkt.
 
-Na het af hebben van de detailpage hebben wij gezamenlijk de data hiervan ingeladen met gebruik van Javascript.
+Na het af hebben van de detailpage hebben wij gezamenlijk de data hiervan ingeladen met gebruik van Javascript. Voorbeeld hiervan:
+```
+const query = window.location.search;
+const projectId = new URLSearchParams(query).get("id");
+const projectText = document.querySelector(".general-paragraph");
+const projectImage = document.querySelector(".general img");
+const projectTitle = document.querySelector(".description_title p")
+const projectDescription = document.querySelector(".short_description")
+
+renderGeneral();
+render();
+
+async function getProjectById() {
+  const req = await fetch("https://chipr.api.fdnd.nl/v1/project");
+  const res = await req.json();
+  
+  return res.data.find((project) => project.id == projectId);
+}
+
+//welcome to section//
+
+async function renderGeneral() {
+  const project = await getProjectById();
+
+  projectTitle.innerText = `${project.name}`;
+  projectDescription.innerText = `${project.short_description}`;
+}
+
+async function render() {
+  const project = await getProjectById();
+  
+  projectText.insertAdjacentHTML("afterbegin", 
+    `
+    <img src="${project.logo}" />
+    <p>${project.description}<p>
+    `
+  )
+}
+```
 
 
 
