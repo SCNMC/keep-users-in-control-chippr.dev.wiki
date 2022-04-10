@@ -82,7 +82,6 @@ async function render() {
  
 
 ## 🖥️ Integreren 
-
-
+Wij hebben gebruik gemaakt van githubpages om dit te integreren.
 
 ## ✅ Testen  
