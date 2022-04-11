@@ -25,6 +25,10 @@ Hierop hebben wij de schets aangepast en zijn wij vervolgens begonnen met bouwen
 ### Schets ontwerpen:
 https://github.com/SCNMC/keep-users-in-control-chippr.dev/wiki/Schetsen
 
+### Digitale schets & aangepaste schets na feedback:
+
+https://www.figma.com/file/lDp1U4hF0wTiwfrh1NKXul/Untitled?node-id=0%3A1
+
 
 ## ⚒️ Bouwen 
 
